@@ -13,3 +13,4 @@
 ### Libs
 
 * [UgisBrekis/StateMachine](https://github.com/UgisBrekis/StateMachine)
+  * [UgisBrekis/StateMachineExamples](https://github.com/UgisBrekis/StateMachineExamples)
