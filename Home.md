@@ -7,6 +7,7 @@
 
 * [UV Mapping](https://en.wikipedia.org/wiki/UV_mapping)
 * [Intor to Godot Shader](https://www.youtube.com/watch?v=xoyk_A0RSpI&list=PLhqJJNjsQ7KHqNMYmTwtsYTeTrqrRP_fP)
+* https://github.com/eraffaelli/GodotEngine-Resources
 
 ### Tools
 
